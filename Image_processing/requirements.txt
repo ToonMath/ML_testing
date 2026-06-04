@@ -1,0 +1,11 @@
+numpy>=1.25
+scipy
+scikit-image
+scikit-learn
+opencv-python
+Pillow
+matplotlib
+jupyterlab
+
+# Optional (GPU builds are large; install only if needed)
+# torch>=2.0.0
